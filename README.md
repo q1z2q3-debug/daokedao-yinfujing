@@ -30,6 +30,7 @@ cp "book/阴符经·阅读版.html" docs/book.html
 ## 许可
 
 CC BY-NC-SA 4.0。底本为公有领域文本，解读文字版权归作者。
+- 代码许可：本仓 `tools/`、`scripts/`、`app/` 内的构建代码与脚本采用 [MIT 许可](LICENSE-CODE)；正文内容、注释、译文、图版仍依根级 [CC BY-NC-SA 4.0](LICENSE)。
 
 ## 资产规程
 
