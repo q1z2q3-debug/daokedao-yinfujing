@@ -2,3 +2,11 @@ _shots/
 __pycache__/
 *.pyc
 .DS_Store
+apk/versions/*.apk
+docs/dl/*.apk
+docs/apk/*.apk
+docs/downloads/*.apk
+packages/**/*.apk
+dl/*.apk
+*.tar
+backups/
